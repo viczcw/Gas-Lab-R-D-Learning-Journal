@@ -1,7 +1,7 @@
-# Gas Lab — GitHub Pages ready
+# Gas Lab — R&D Learning Journal
 
-Extract this archive into a GitHub repository root. Set GitHub Pages to deploy the main branch, root directory. Or use a static web server (python3 -m http.server 8000). The site uses relative assets and requires no build or API key.
+Static GitHub Pages site, served from main/root. No build required. The journal includes detailed bilingual lessons, diagrams, illustrative AI-generated teaching photos, in-line interactive labs, quiz questions, and original printable handouts. The full expanded lessons can be printed or saved as PDF from the browser. Original handouts remain intact.
 
-Your app data stays local to your browser. Use Export / import notes to migrate your data. New lessons are appended to lessons.json with stable IDs and a printable PDF in pdfs/. If you migrate the daily automation to a new GitHub repository, provide its exact owner/repository and branch; the copy does not automatically sync.
+**Content maintenance:** Append each new dated lesson to `lessons.json`. Use consecutive unique numeric day IDs and stable block IDs (`d15-b1`, etc.). Lesson fields: day, date (YYYY-MM-DD), title, zh, short, category, summary, blocks, quiz, minutes, pdf, refs. Each block contains id, heading, text, and optional extras. Supported extras: table (headers, rows), formula (text, optional caption), bullets (items), lab (key matching a calculator in app.js), diagram (kind, title, caption), photo (index, title, caption; indexes 0–5 refer to existing illustration collage). Include original educational examples and limitations, references and explanations for quizzes. Put the day's printable handout at its relative pdf path. Do not overwrite earlier lessons or their stable IDs.
 
-This archive contains December 9–22, 2026 lessons. Days 8 and 11 are reconstructed.
+**Privacy:** Notes, highlights, quiz answers and bookmarks are stored in the user's browser and can be exported. The optional password screen is a casual deterrent, not access control: public repository and file URLs are still accessible. Do not store sensitive or company-confidential content in this public repository.
