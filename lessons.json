@@ -1,0 +1,1340 @@
+[
+  {
+    "day": 1,
+    "date": "2026-12-09",
+    "title": "Industrial Gas Industry",
+    "zh": "工业气体行业概览",
+    "short": "Gas industry",
+    "category": "Foundations",
+    "summary": "Understand bulk, specialty, and medical gases and the supply chain from production to use.",
+    "blocks": [
+      {
+        "id": "d1-b1",
+        "heading": "Learning objectives 学习目标",
+        "text": "区分大宗气体、特种气体和医用气体，理解气体供应链和研发价值。"
+      },
+      {
+        "id": "d1-b2",
+        "heading": "Industry categories 行业分类",
+        "text": "Bulk gases（大宗气体）通常强调规模和稳定供应，例如 O₂、N₂、Ar。Specialty gases（特种气体）强调特定纯度、组成、杂质限值或用途，例如校准混合气。Medical gases（医用气体）强调预期医疗用途及适用质量法规。这些分类可以重叠。"
+      },
+      {
+        "id": "d1-b3",
+        "heading": "Common gases 常见气体",
+        "text": "O₂：氧疗及氧化过程；N₂：惰性保护；Ar：焊接及分析；He：低温及检漏；H₂：还原及能源；CO₂：培养环境及部分医疗应用；N₂O、NO：特定医疗用途。用途取决于产品等级和法规。"
+      },
+      {
+        "id": "d1-b4",
+        "heading": "Supply chain 供应链",
+        "text": "原料 → 分离或合成 → 提纯 → 检测 → 储运 → 客户使用。研发可以针对分离效率、杂质控制、测量准确性或交付可靠性。医院需要的不只是氧气分子，还需要持续供气、适合的压力、质量文件及备用能力。"
+      },
+      {
+        "id": "d1-b5",
+        "heading": "Engineering connection 工程联系",
+        "text": "你的医疗器械设计背景可用于把临床工作流程转化为气体产品和输送系统需求。产品规格应从真实使用需求反推。"
+      },
+      {
+        "id": "d1-b6",
+        "heading": "Workplace English",
+        "text": "What are the critical product specifications for this application? — 该应用的关键产品规格是什么？"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "特种气体主要强调什么？",
+        "options": [
+          "包装颜色",
+          "特定组成、杂质及用途",
+          "单纯产量"
+        ],
+        "answer": 1,
+        "explanation": "特种气体通常具有特定质量规格。"
+      },
+      {
+        "question": "医用氧气是否只需满足纯度要求？",
+        "options": [
+          "是",
+          "只需气瓶合格",
+          "否，还需适用质量与供应要求"
+        ],
+        "answer": 2,
+        "explanation": "质量体系、标识、杂质及供应可靠性同样重要。"
+      },
+      {
+        "question": "质量控制应出现在哪里？",
+        "options": [
+          "只有检测环节",
+          "贯穿生产至使用",
+          "只有运输环节"
+        ],
+        "answer": 1,
+        "explanation": "各环节都可能改变最终质量。"
+      }
+    ],
+    "minutes": 20,
+    "pdf": "pdfs/Linde_Day_01.pdf",
+    "refs": [
+      [
+        "NIST Chemistry WebBook",
+        "https://webbook.nist.gov/chemistry/fluid/"
+      ],
+      [
+        "IUPAC Gold Book",
+        "https://goldbook.iupac.org/"
+      ],
+      [
+        "Linde Engineering",
+        "https://www.linde-engineering.com/"
+      ],
+      [
+        "WHO Oxygen",
+        "https://www.who.int/health-topics/oxygen"
+      ],
+      [
+        "FDA Drugs",
+        "https://www.fda.gov/drugs"
+      ]
+    ],
+    "reconstructed": false,
+    "calc": null
+  },
+  {
+    "day": 2,
+    "date": "2026-12-10",
+    "title": "Fundamental Gas Properties",
+    "zh": "气体基本物性",
+    "short": "Gas properties",
+    "category": "Foundations",
+    "summary": "Use absolute pressure, thermodynamic temperature, density and the compressibility factor.",
+    "blocks": [
+      {
+        "id": "d2-b1",
+        "heading": "Learning objectives 学习目标",
+        "text": "理解绝对压力、表压、温度、密度以及理想与真实气体。"
+      },
+      {
+        "id": "d2-b2",
+        "heading": "Pressure and temperature 压力与温度",
+        "text": "Absolute pressure（绝对压力）以真空为零；gauge pressure（表压）以当地大气压为零。Pabs = Pgauge + Patm。热力学计算采用 K：T = °C + 273.15。"
+      },
+      {
+        "id": "d2-b3",
+        "heading": "Equation of state 状态方程",
+        "text": "理想气体 PV = nRT；密度 ρ = PM/(RT)。真实气体 PV = ZnRT，Z 为 compressibility factor（压缩因子）。高压或接近相变时不能默认 Z = 1。"
+      },
+      {
+        "id": "d2-b4",
+        "heading": "Worked example 计算示例",
+        "text": "25°C、101.325 kPa 下，氮气摩尔质量约 0.0280 kg/mol，理想密度 = 101325 × 0.0280/(8.314 × 298.15) ≈ 1.14 kg/m³。若绝对压力翻倍且温度不变，理想密度翻倍。"
+      },
+      {
+        "id": "d2-b5",
+        "heading": "Engineering connection 工程联系",
+        "text": "压力传感器读数需要注明表压或绝对压力。流量测量也受温度、气体组成和校准影响。医疗器械测试中的传感器校准与边界条件控制同样适用。"
+      },
+      {
+        "id": "d2-b6",
+        "heading": "Workplace English",
+        "text": "Is this pressure reported as gauge or absolute pressure? — 这是表压还是绝对压力？"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "200 kPa 表压、101 kPa 大气压对应绝对压力？",
+        "options": [
+          "99 kPa",
+          "200 kPa",
+          "301 kPa"
+        ],
+        "answer": 2,
+        "explanation": "绝对压力 = 表压 + 大气压。"
+      },
+      {
+        "question": "状态方程使用哪个温标？",
+        "options": [
+          "摄氏度",
+          "开尔文",
+          "华氏度"
+        ],
+        "answer": 1,
+        "explanation": "热力学关系要求绝对温标。"
+      },
+      {
+        "question": "Z 不等于 1 表示什么？",
+        "options": [
+          "真实气体偏离理想近似",
+          "压力为零",
+          "没有气体"
+        ],
+        "answer": 0,
+        "explanation": "Z 衡量真实气体对理想关系的偏离。"
+      }
+    ],
+    "minutes": 20,
+    "pdf": "pdfs/Linde_Day_02.pdf",
+    "refs": [
+      [
+        "NIST Chemistry WebBook",
+        "https://webbook.nist.gov/chemistry/fluid/"
+      ],
+      [
+        "IUPAC Gold Book",
+        "https://goldbook.iupac.org/"
+      ],
+      [
+        "Linde Engineering",
+        "https://www.linde-engineering.com/"
+      ]
+    ],
+    "reconstructed": false,
+    "calc": "density"
+  },
+  {
+    "day": 3,
+    "date": "2026-12-11",
+    "title": "Gas Units & Standard Conditions",
+    "zh": "气体单位与参考状态",
+    "short": "Units & flow",
+    "category": "Foundations",
+    "summary": "Compare SLPM, ALPM and mass flow under consistent reference conditions.",
+    "blocks": [
+      {
+        "id": "d3-b1",
+        "heading": "Learning objectives 学习目标",
+        "text": "区分标准体积流量、实际体积流量与质量流量。"
+      },
+      {
+        "id": "d3-b2",
+        "heading": "Flow fundamentals 流量基础",
+        "text": "ALPM 表示实际工况下的 L/min；SLPM 表示指定标准状态下的等效 L/min。Nm³/h 也必须注明参考温度与压力。质量流量 kg/h 不随体积参考状态改变。"
+      },
+      {
+        "id": "d3-b3",
+        "heading": "Conversion 换算",
+        "text": "同一摩尔流量下，理想气体 Qs = Qa × Pa/Ps × Ts/Ta。压力采用绝对压力、温度采用 K。真实气体还需考虑 Z。"
+      },
+      {
+        "id": "d3-b4",
+        "heading": "Worked example 计算示例",
+        "text": "实际流量 10 L/min、绝对压力 200 kPa、温度 300 K；参考状态 101.325 kPa、293.15 K。标准流量约 19.29 L/min。"
+      },
+      {
+        "id": "d3-b5",
+        "heading": "Instrumentation 仪器",
+        "text": "Mass flow controller (MFC) 控制流量；不同气体热物性可能影响热式 MFC 的响应。核对气体校准、量程、参考状态及不确定度。比较医疗设备流量数据之前也必须统一测量基准。"
+      },
+      {
+        "id": "d3-b6",
+        "heading": "Workplace English",
+        "text": "What reference conditions are these flow rates based on? — 流量基于什么参考状态？"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "SLPM 与 ALPM 不同的原因？",
+        "options": [
+          "体积随温度和压力变化",
+          "质量凭空变化",
+          "L 的定义不同"
+        ],
+        "answer": 0,
+        "explanation": "标准与实际流量基于不同工况。"
+      },
+      {
+        "question": "同温下绝对压力翻倍、固定实际流量，标准流量如何变化？",
+        "options": [
+          "减半",
+          "理想近似下翻倍",
+          "不变"
+        ],
+        "answer": 1,
+        "explanation": "同温下摩尔流量与绝对压力成正比。"
+      },
+      {
+        "question": "MFC 更换气体时应确认什么？",
+        "options": [
+          "仅外观",
+          "仅气瓶标签",
+          "校准、量程及参考状态"
+        ],
+        "answer": 2,
+        "explanation": "不同气体可能具有不同响应。"
+      }
+    ],
+    "minutes": 20,
+    "pdf": "pdfs/Linde_Day_03.pdf",
+    "refs": [
+      [
+        "NIST Chemistry WebBook",
+        "https://webbook.nist.gov/chemistry/fluid/"
+      ],
+      [
+        "IUPAC Gold Book",
+        "https://goldbook.iupac.org/"
+      ],
+      [
+        "Linde Engineering",
+        "https://www.linde-engineering.com/"
+      ]
+    ],
+    "reconstructed": false,
+    "calc": "flow"
+  },
+  {
+    "day": 4,
+    "date": "2026-12-12",
+    "title": "Gas Composition & Partial Pressure",
+    "zh": "气体组成与分压",
+    "short": "Composition",
+    "category": "Foundations",
+    "summary": "Convert % to ppm and ppb; connect mole fraction to partial pressure.",
+    "blocks": [
+      {
+        "id": "d4-b1",
+        "heading": "Learning objectives 学习目标",
+        "text": "掌握摩尔分数、ppm、ppb、纯度和分压概念。"
+      },
+      {
+        "id": "d4-b2",
+        "heading": "Composition 组成",
+        "text": "摩尔分数 xᵢ = nᵢ/n_total。1% = 10,000 ppm；1 ppm = 1,000 ppb。理想气体同温同压下体积分数等于摩尔分数。必须明确浓度基准。"
+      },
+      {
+        "id": "d4-b3",
+        "heading": "Purity 纯度",
+        "text": "99.999% 纯度对应总杂质约 10 ppm（假设同一摩尔基准且完整计量）。总杂质相同不意味着每种杂质含量相同。"
+      },
+      {
+        "id": "d4-b4",
+        "heading": "Dalton’s law 道尔顿分压定律",
+        "text": "Pᵢ = xᵢ × Ptotal。干空气氧气约 20.95%，在 760 mmHg 下氧分压约 159 mmHg。37°C 充分加湿后吸入氧分压约 0.2095 × (760 − 47) = 149.4 mmHg。"
+      },
+      {
+        "id": "d4-b5",
+        "heading": "Mixing example 混合示例",
+        "text": "同一参考状态下，1 L/min 纯目标气体与 99 L/min 不含目标物的平衡气，理想混合浓度为 1 mol%。这是物料衡算示例，不是实际配气操作规程。"
+      },
+      {
+        "id": "d4-b6",
+        "heading": "Engineering connection 工程联系",
+        "text": "区分供应端纯度、患者 FiO₂（吸入氧浓度）、PaO₂（动脉血氧分压）与 SpO₂（外周血氧饱和度），避免混淆产品性能与临床结果。"
+      },
+      {
+        "id": "d4-b7",
+        "heading": "Workplace English",
+        "text": "Is the concentration specified on a molar or mass basis? — 浓度采用摩尔还是质量基准？"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "0.01% 等于多少 ppm？",
+        "options": [
+          "10",
+          "100",
+          "1000"
+        ],
+        "answer": 1,
+        "explanation": "百分数乘以 10,000。"
+      },
+      {
+        "question": "99.999% 对应总杂质多少 ppm？",
+        "options": [
+          "10",
+          "100",
+          "1"
+        ],
+        "answer": 0,
+        "explanation": "计算：(100 − 99.999) × 10,000。"
+      },
+      {
+        "question": "产品氧气纯度为何不等于患者 FiO₂？",
+        "options": [
+          "因为二者完全无关",
+          "因为温度始终固定",
+          "设备、混气和呼吸条件影响实际吸入浓度"
+        ],
+        "answer": 2,
+        "explanation": "产品规格与临床暴露条件不同。"
+      }
+    ],
+    "minutes": 20,
+    "pdf": "pdfs/Linde_Day_04.pdf",
+    "refs": [
+      [
+        "NIST Chemistry WebBook",
+        "https://webbook.nist.gov/chemistry/fluid/"
+      ],
+      [
+        "IUPAC Gold Book",
+        "https://goldbook.iupac.org/"
+      ],
+      [
+        "Linde Engineering",
+        "https://www.linde-engineering.com/"
+      ]
+    ],
+    "reconstructed": false,
+    "calc": "purity"
+  },
+  {
+    "day": 5,
+    "date": "2026-12-13",
+    "title": "Phase Behavior & Liquefaction",
+    "zh": "相变与液化",
+    "short": "Phase & liquefaction",
+    "category": "Foundations",
+    "summary": "Learn saturation, critical temperature, throttling and cryogenic boil-off.",
+    "blocks": [
+      {
+        "id": "d5-b1",
+        "heading": "Learning objectives 学习目标",
+        "text": "理解气液平衡、临界点、节流及蒸发损失。"
+      },
+      {
+        "id": "d5-b2",
+        "heading": "Phase behavior 相变",
+        "text": "饱和压力是在指定温度下气液平衡的压力。临界温度以上不能仅靠加压实现通常意义上的气液相变。氧气常压沸点约 −183°C。"
+      },
+      {
+        "id": "d5-b3",
+        "heading": "Liquefaction 液化",
+        "text": "Joule–Thomson effect（焦耳-汤姆孙效应）描述等焓节流时温度变化，方向取决于气体及状态；并非所有气体节流都会降温。"
+      },
+      {
+        "id": "d5-b4",
+        "heading": "Liquid oxygen example 液氧案例",
+        "text": "液氧密度近似 1.14 kg/L。1 L 液氧约含 35.6 mol 氧，在 20°C、1 atm 理想气体近似下约为 857 L 气态氧。膨胀比依参考状态而变。"
+      },
+      {
+        "id": "d5-b5",
+        "heading": "Storage 储存",
+        "text": "Boil-off（蒸发气）来自热量进入低温液体。储罐容量、蒸发损失、峰值汽化能力与补给周期是不同设计变量。低温与富氧风险须由正式培训覆盖。"
+      },
+      {
+        "id": "d5-b6",
+        "heading": "Workplace English",
+        "text": "What is the assumed boil-off rate? — 假设的蒸发损失率是多少？热传递和系统可靠性是 ME 背景可迁移的能力。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "临界温度以上能否仅靠加压发生通常气液相变？",
+        "options": [
+          "不能",
+          "一定可以",
+          "取决于容器颜色"
+        ],
+        "answer": 0,
+        "explanation": "超过临界温度不能通过通常气液相变液化。"
+      },
+      {
+        "question": "2 L 液氧按案例约相当于多少气态氧？",
+        "options": [
+          "857 L",
+          "1714 L",
+          "2 L"
+        ],
+        "answer": 1,
+        "explanation": "2 × 857 = 1714 L。"
+      },
+      {
+        "question": "节流是否一定降温？",
+        "options": [
+          "一定",
+          "只取决于管长",
+          "不一定"
+        ],
+        "answer": 2,
+        "explanation": "取决于气体与热力学状态。"
+      }
+    ],
+    "minutes": 20,
+    "pdf": "pdfs/Linde_Day_05.pdf",
+    "refs": [
+      [
+        "NIST Chemistry WebBook",
+        "https://webbook.nist.gov/chemistry/fluid/"
+      ],
+      [
+        "IUPAC Gold Book",
+        "https://goldbook.iupac.org/"
+      ],
+      [
+        "Linde Engineering",
+        "https://www.linde-engineering.com/"
+      ]
+    ],
+    "reconstructed": false,
+    "calc": null
+  },
+  {
+    "day": 6,
+    "date": "2026-12-14",
+    "title": "Air Separation & Gas Production",
+    "zh": "空气分离与气体生产",
+    "short": "Air separation",
+    "category": "Foundations",
+    "summary": "Compare cryogenic air separation, PSA and membranes; calculate recovery and yield.",
+    "blocks": [
+      {
+        "id": "d6-b1",
+        "heading": "Learning objectives 学习目标",
+        "text": "比较低温空分、PSA、膜分离及回收率。"
+      },
+      {
+        "id": "d6-b2",
+        "heading": "Cryogenic air separation 低温空分",
+        "text": "利用空气组分挥发性差异进行低温精馏，适合规模化生产氧、氮及氩。概念流程包含空气预处理、换热、制冷与精馏。"
+      },
+      {
+        "id": "d6-b3",
+        "heading": "Adsorption and membranes 吸附与膜",
+        "text": "PSA（变压吸附）利用选择性吸附和压力变化分离组分；膜分离利用组分透过速率差异。技术选择考虑纯度、规模、能耗及客户需求。"
+      },
+      {
+        "id": "d6-b4",
+        "heading": "Performance metrics 性能指标",
+        "text": "Purity = 产品中目标组分比例；Recovery = 产品中目标组分量 / 原料中目标组分量；Yield = 产品总量 / 原料总量。采用一致摩尔或标准体积基准。"
+      },
+      {
+        "id": "d6-b5",
+        "heading": "Worked example 计算示例",
+        "text": "空气 1,000 Nm³/h、氧含量 20.95%、回收率 90%、产品纯度 99.5%。回收氧 = 1,000 × 0.2095 × 0.9 = 188.55 Nm³/h；产品总流量 188.55/0.995 ≈ 189.50 Nm³/h；产率约 18.95%。"
+      },
+      {
+        "id": "d6-b6",
+        "heading": "Workplace English",
+        "text": "How does the process trade off purity, recovery, and energy consumption? — 工艺如何权衡纯度、回收率和能耗？工程设计通常是多目标权衡。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "PSA 与膜分离采用什么机制？",
+        "options": [
+          "选择性吸附与选择性透过",
+          "光谱吸收",
+          "只有重力"
+        ],
+        "answer": 0,
+        "explanation": "两种方法依靠不同分离机理。"
+      },
+      {
+        "question": "高纯度必然意味着高回收率吗？",
+        "options": [
+          "是",
+          "不一定",
+          "纯度等于回收率"
+        ],
+        "answer": 1,
+        "explanation": "两者定义不同，可能存在权衡。"
+      },
+      {
+        "question": "案例的回收氧量是多少？",
+        "options": [
+          "209.5 Nm³/h",
+          "1000 Nm³/h",
+          "188.55 Nm³/h"
+        ],
+        "answer": 2,
+        "explanation": "1000 × 0.2095 × 0.90。"
+      }
+    ],
+    "minutes": 20,
+    "pdf": "pdfs/Linde_Day_06.pdf",
+    "refs": [
+      [
+        "NIST Chemistry WebBook",
+        "https://webbook.nist.gov/chemistry/fluid/"
+      ],
+      [
+        "IUPAC Gold Book",
+        "https://goldbook.iupac.org/"
+      ],
+      [
+        "Linde Engineering",
+        "https://www.linde-engineering.com/"
+      ]
+    ],
+    "reconstructed": false,
+    "calc": "recovery"
+  },
+  {
+    "day": 7,
+    "date": "2026-12-15",
+    "title": "Week 1 Review: From Air to Patient",
+    "zh": "第一周综合复习：从空气到患者",
+    "short": "Week 1 review",
+    "category": "Review",
+    "summary": "Integrate production, oxygen inventory, partial pressure and R&D verification.",
+    "blocks": [
+      {
+        "id": "d7-b1",
+        "heading": "System chain 系统链路",
+        "text": "大气空气 → 空分 → 提纯与质量检测 → 液氧储存 → 运输 → 医院汽化 → 管道 → 临床应用。质量控制贯穿全程。"
+      },
+      {
+        "id": "d7-b2",
+        "heading": "Production balance 生产衡算",
+        "text": "空气 10,000 Nm³/h，氧含量 20.95%，回收率 90%，纯度 99.5%。原料氧 2,095；回收氧 1,885.5；产品总流量约 1,894.97 Nm³/h；产率 18.95%。"
+      },
+      {
+        "id": "d7-b3",
+        "heading": "Inventory and peak demand 库存与峰值",
+        "text": "假设平均需求 800 SLPM（20°C、1 atm），每天需求 1,152,000 L 气体。按 857:1 膨胀比，液氧需求约 1,344 L/day。10,000 L 名义容量、80% 假设可用存量对应约 5.95 天。峰值 1,400 SLPM 需要独立评价汽化器与管道能力。仅为教学模型。"
+      },
+      {
+        "id": "d7-b4",
+        "heading": "Physiology and R&D 生理与研发",
+        "text": "充分加湿时 PIO₂ = FiO₂ × (PB − 47 mmHg)。供应端纯度、FiO₂、PaO₂、SpO₂ 是不同指标。虚构测试：名义压力 400 kPa，最高测试流量下 A 为 393 kPa（−1.75%），B 为 371 kPa（−7.25%）。A 初步更稳定，但还需重复性、测量不确定度、代表性工况和验收标准。"
+      },
+      {
+        "id": "d7-b5",
+        "heading": "Engineering connection 工程联系",
+        "text": "你的 Mid-Design Evaluation Guide 可帮助区分 verification（满足技术要求）、validation（满足预期用途）与 implementation evaluation（真实环境中的采用与运行）。"
+      },
+      {
+        "id": "d7-b6",
+        "heading": "Workplace English",
+        "text": "The preliminary results suggest better pressure stability, but we should assess repeatability and measurement uncertainty. — 初步结果显示压力更稳定，但仍需评价重复性与测量不确定度。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "5,000 Nm³/h 空气、20.95% O₂、85% 回收，回收氧量？",
+        "options": [
+          "890.375 Nm³/h",
+          "1047.5 Nm³/h",
+          "5000 Nm³/h"
+        ],
+        "answer": 0,
+        "explanation": "5000 × 0.2095 × 0.85。"
+      },
+      {
+        "question": "600 SLPM 平均需求、5000 L 可用液氧，按 857:1 理论供应多久？",
+        "options": [
+          "约 2 天",
+          "约 4.96 天",
+          "约 30 天"
+        ],
+        "answer": 1,
+        "explanation": "5000 × 857 / (600 × 1440) ≈ 4.96 天；另需评价峰值及备用供应。"
+      },
+      {
+        "question": "纯度和压力稳定即可证明临床效果吗？",
+        "options": [
+          "是",
+          "只需压力",
+          "否，需要预期用途及临床证据"
+        ],
+        "answer": 2,
+        "explanation": "技术验证、临床验证及真实环境实施证据不同。"
+      }
+    ],
+    "minutes": 20,
+    "pdf": "pdfs/Linde_Day_07.pdf",
+    "refs": [
+      [
+        "NIST Chemistry WebBook",
+        "https://webbook.nist.gov/chemistry/fluid/"
+      ],
+      [
+        "IUPAC Gold Book",
+        "https://goldbook.iupac.org/"
+      ],
+      [
+        "Linde Engineering",
+        "https://www.linde-engineering.com/"
+      ]
+    ],
+    "reconstructed": false,
+    "calc": "inventory"
+  },
+  {
+    "day": 8,
+    "date": "2026-12-16",
+    "title": "Gas Purification & Impurity Control",
+    "zh": "气体提纯与杂质控制",
+    "short": "Purification",
+    "category": "Specialty gases",
+    "summary": "Understand impurity load, removal efficiency and breakthrough curves.",
+    "blocks": [
+      {
+        "id": "d8-b1",
+        "heading": "Learning objectives 学习目标",
+        "text": "理解杂质来源、净化性能和穿透阈值。本节根据第 9、14 天讲义中对第 8 天的回顾重建。"
+      },
+      {
+        "id": "d8-b2",
+        "heading": "Impurities 杂质来源",
+        "text": "痕量水分、氧、烃类及其他组分可能来自原料、设备表面、泄漏或取样系统。需先定义目标杂质、浓度基准、入口与出口条件及所需限值。"
+      },
+      {
+        "id": "d8-b3",
+        "heading": "Removal efficiency 去除率",
+        "text": "η = (Cin − Cout)/Cin。在流量及浓度基准一致时，入口为 1000 ppm、去除率 99.9% 的理想化出口为 1 ppm。高去除率不保证达到更严格的出口限值。"
+      },
+      {
+        "id": "d8-b4",
+        "heading": "Impurity load 杂质负荷",
+        "text": "以一致摩尔基准计算目标杂质的物质的量流率，再乘摩尔质量得到质量负荷。Day 9 使用 2.30 g 水/天的教学负荷。净化材料的工作容量须结合实际出口阈值。"
+      },
+      {
+        "id": "d8-b5",
+        "heading": "Breakthrough 穿透",
+        "text": "穿透曲线描述出口杂质浓度相对入口浓度随时间变化。达到预先规定的出口阈值意味着测试定义下的穿透；不是材料完全饱和的同义词。材料选择、竞争吸附、流量等均影响动态表现。"
+      },
+      {
+        "id": "d8-b6",
+        "heading": "Engineering connection 工程联系",
+        "text": "将净化技术视为一个具有明确输入、输出规格和验证证据的子系统；不能仅凭材料标称性能判断使用点质量。"
+      },
+      {
+        "id": "d8-b7",
+        "heading": "Workplace English",
+        "text": "What is the breakthrough criterion and how is it measured? — 穿透判据是什么？如何测量？"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "入口 1000 ppm，去除率 99.9%，理想出口？",
+        "options": [
+          "100 ppm",
+          "1 ppm",
+          "0 ppm"
+        ],
+        "answer": 1,
+        "explanation": "1000 × (1 − 0.999) = 1 ppm。"
+      },
+      {
+        "question": "高去除率是否保证满足任何出口限值？",
+        "options": [
+          "是",
+          "只能看入口",
+          "否，需比较绝对出口浓度与规格"
+        ],
+        "answer": 2,
+        "explanation": "百分比不替代出口规格。"
+      },
+      {
+        "question": "穿透阈值与完全饱和是否相同？",
+        "options": [
+          "不一定",
+          "总是相同",
+          "只有水分相同"
+        ],
+        "answer": 0,
+        "explanation": "穿透依据规定出口判据。"
+      }
+    ],
+    "minutes": 20,
+    "pdf": "pdfs/Linde_Day_08.pdf",
+    "refs": [
+      [
+        "NIST Chemistry WebBook",
+        "https://webbook.nist.gov/chemistry/fluid/"
+      ],
+      [
+        "IUPAC Gold Book",
+        "https://goldbook.iupac.org/"
+      ],
+      [
+        "Linde Engineering",
+        "https://www.linde-engineering.com/"
+      ]
+    ],
+    "reconstructed": true,
+    "calc": "removal"
+  },
+  {
+    "day": 9,
+    "date": "2026-12-17",
+    "title": "Adsorbents & Getters",
+    "zh": "吸附剂、吸气剂与传质机制",
+    "short": "Adsorbents & getters",
+    "category": "Specialty gases",
+    "summary": "Compare adsorption materials, isotherms, dynamic capacity and mass transfer.",
+    "blocks": [
+      {
+        "id": "d9-b1",
+        "heading": "Learning objectives 学习目标",
+        "text": "理解材料选择性、平衡容量与动态容量，比较净化材料并计算理论使用时间。"
+      },
+      {
+        "id": "d9-b2",
+        "heading": "Material mechanisms 材料机制",
+        "text": "Physisorption（物理吸附）依靠分子间作用力，通常可逆；Chemisorption（化学吸附）涉及化学键形成。Getter（吸气剂）与特定杂质发生化学作用，容量有限。催化剂促进反应，并非必然储存杂质。"
+      },
+      {
+        "id": "d9-b3",
+        "heading": "Material selection 材料选择",
+        "text": "Molecular sieve（分子筛）常见沸石具有规则微孔；activated alumina（活性氧化铝）常用于干燥；activated carbon（活性炭）常捕获有机蒸气；getter 适合特定载气中的特定反应性杂质。需考虑相容性、温度、压力和竞争吸附。"
+      },
+      {
+        "id": "d9-b4",
+        "heading": "Equilibrium versus kinetics 平衡与动力学",
+        "text": "Langmuir 等温线 q = qmax bp/(1 + bp)，b 为亲和力参数。低分压下 q ≈ qmax bp；高分压趋近 qmax。平衡容量不等于流动条件下的实际工作容量；真实材料可能不符合模型假设。"
+      },
+      {
+        "id": "d9-b5",
+        "heading": "Packed bed and breakthrough 填充床与穿透",
+        "text": "Mass transfer zone（传质区）随运行向出口移动。较高流量可能缩短接触时间；较小颗粒通常缩短扩散距离但可能增加压降。Regeneration（再生）须依照批准程序，不能假定所有材料均可再生。"
+      },
+      {
+        "id": "d9-b6",
+        "heading": "Worked example 动态容量",
+        "text": "教学负荷 2.30 g 水/天，材料 500 g，动态容量 0.08 g/g，可用容量 40 g，估计达到阈值时间 17.4 天。若负荷翻倍且容量不变则 8.7 天。若误用平衡容量 0.20 g/g，会估计 43.5 天。不是实际更换周期建议。"
+      },
+      {
+        "id": "d9-b7",
+        "heading": "Engineering connection & English",
+        "text": "类比生物传感器的饱和结合曲线，平衡能力不等于响应速度。What is the working capacity at the specified breakthrough threshold? — 指定穿透阈值下的工作容量是多少？ Is the process limited by equilibrium or mass transfer?"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "比表面积最大就一定最好吗？",
+        "options": [
+          "是",
+          "不一定，需考虑选择性、传质及相容性",
+          "只需表面积"
+        ],
+        "answer": 1,
+        "explanation": "孔径、亲和力及竞争吸附同样重要。"
+      },
+      {
+        "question": "250 g 材料、0.06 g/g 动态容量、1.5 g/day 负荷，时间？",
+        "options": [
+          "10 天",
+          "15 天",
+          "25 天"
+        ],
+        "answer": 0,
+        "explanation": "250 × 0.06 / 1.5 = 10 天。"
+      },
+      {
+        "question": "平衡容量相同却出现不同穿透时间原因？",
+        "options": [
+          "密度必然相同",
+          "浓度为零",
+          "气膜、孔内扩散和床层流动不同"
+        ],
+        "answer": 2,
+        "explanation": "动力学可导致不同床层利用率。"
+      }
+    ],
+    "minutes": 20,
+    "pdf": "pdfs/Linde_Day_09.pdf",
+    "refs": [
+      [
+        "International Adsorption Society",
+        "https://www.int-ads-soc.org/what-is-adsorption/"
+      ],
+      [
+        "Zeolites in Adsorption Processes",
+        "https://doi.org/10.1021/acs.chemrev.2c00140"
+      ],
+      [
+        "IUPAC Gold Book",
+        "https://goldbook.iupac.org/terms/view/A00154"
+      ]
+    ],
+    "reconstructed": false,
+    "calc": "capacity"
+  },
+  {
+    "day": 10,
+    "date": "2026-12-18",
+    "title": "Specialty Gas Mixtures & Blending",
+    "zh": "特种混合气体与配气技术",
+    "short": "Mixtures & blending",
+    "category": "Specialty gases",
+    "summary": "Understand gravimetric, partial-pressure and dynamic blending and impurity effects.",
+    "blocks": [
+      {
+        "id": "d10-b1",
+        "heading": "Learning objectives 学习目标",
+        "text": "比较三种配气方法，计算摩尔分数与流量，识别背景杂质及质量控制问题。"
+      },
+      {
+        "id": "d10-b2",
+        "heading": "Definitions 核心概念",
+        "text": "Specialty gas mixture（特种混合气体）具有指定组成和用途。Analyte / minor component（待测组分/少量组分）是关注成分；balance gas（平衡气）构成其余部分。Calibration gas（校准气）用于建立仪器响应与已知浓度关系，不是所有混合气都属于认证标准物质。"
+      },
+      {
+        "id": "d10-b3",
+        "heading": "Three blending methods 三种方法",
+        "text": "Gravimetric blending（重量法）依据质量和摩尔质量推算组成；manometric / partial-pressure blending（分压法）依据压力变化推算物质的量，需考虑真实气体与温度；dynamic blending（动态配气）依据已知组成气流的摩尔流量比。质量链：原料分析 → 配气 → 均匀化 → 分析 → 证书。"
+      },
+      {
+        "id": "d10-b4",
+        "heading": "Worked example A 重量法",
+        "text": "nᵢ = mᵢ/Mᵢ，xᵢ = nᵢ/Σnⱼ。100 mol 总量、0.1 mol% CO₂：CO₂ 0.100 mol = 4.401 g，N₂ 99.900 mol = 2798.599 g，CO₂ 质量分数约 0.1570%。目标降至 10 ppm 时只有 44.01 mg CO₂，称量相对误差更重要。仅为物料平衡。"
+      },
+      {
+        "id": "d10-b5",
+        "heading": "Worked example B 动态稀释",
+        "text": "xout = (xpQp + xbQb)/(Qp+Qb)，流量基准一致。1000 ppm 母气和零背景平衡气，目标 10 ppm、总流量 1 SLPM：母气 0.01、平衡气 0.99 SLPM。若背景含 2 ppm CO₂，实际输出 11.98 ppm，高 19.8%。若保持 10 ppm，理论母气占比 (10−2)/(1000−2) ≈ 0.008016。实际系统需验证。"
+      },
+      {
+        "id": "d10-b6",
+        "heading": "Product quality 产品质量",
+        "text": "Nominal concentration（标称浓度）为目标；certified value（认证值）为规定程序赋值；blend tolerance（配气容差）描述允许制造偏差；measurement uncertainty（测量不确定度）描述赋值可信程度。目标 100 ppm ±5%，认证 102 ppm ±2 ppm（k=2），报告区间 100–104 ppm；仍需明确判定规则。"
+      },
+      {
+        "id": "d10-b7",
+        "heading": "Engineering connection & English",
+        "text": "参考气本身有偏差会令高重复性的传感器被错误校准。验证多个浓度点、残差和漂移，区分气源与传感器误差。What is the balance gas? What is the certified value and its uncertainty? Have we accounted for impurities in the balance gas?"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "质量分数能否直接作为摩尔分数？",
+        "options": [
+          "可以",
+          "仅需单位相同",
+          "不可以，需用摩尔质量换算"
+        ],
+        "answer": 2,
+        "explanation": "不同组分摩尔质量不同。"
+      },
+      {
+        "question": "500 ppm 母气、零背景、2 SLPM 总流量、目标 25 ppm，母气流量？",
+        "options": [
+          "0.10 SLPM",
+          "0.50 SLPM",
+          "1.90 SLPM"
+        ],
+        "answer": 0,
+        "explanation": "25/500 × 2 = 0.10。"
+      },
+      {
+        "question": "100 ppm ±5%，认证 103 ±4 ppm，能否自动判定合格？",
+        "options": [
+          "一定合格",
+          "需明确规则，报告区间越过上限",
+          "一定超限"
+        ],
+        "answer": 1,
+        "explanation": "中心值符合但区间 99–107 ppm，不能代替判定规则。"
+      }
+    ],
+    "minutes": 20,
+    "pdf": "pdfs/Linde_Day_10.pdf",
+    "refs": [
+      [
+        "NIST traceable calibration gases",
+        "https://www.nist.gov/programs-projects/traceable-calibration-gases-srms-ntrms-and-protocol-gases"
+      ],
+      [
+        "NIST gas mixture SRMs",
+        "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.260-222.pdf"
+      ],
+      [
+        "Linde Specialty Gas Mixtures",
+        "https://www.lindedirect.com/solutions/specialty-gases-solutions/specialty-gas-mixtures"
+      ]
+    ],
+    "reconstructed": false,
+    "calc": "blending"
+  },
+  {
+    "day": 11,
+    "date": "2026-12-19",
+    "title": "Trace Concentrations & Mixture Stability",
+    "zh": "痕量浓度与混合气稳定性",
+    "short": "Mixture stability",
+    "category": "Specialty gases",
+    "summary": "Distinguish trace concentration, homogeneity, long-term drift and analytical uncertainty.",
+    "blocks": [
+      {
+        "id": "d11-b1",
+        "heading": "Learning objectives 学习目标",
+        "text": "理解痕量组分的相对误差、均匀性与时间稳定性。本节根据第 10、12、14 天对第 11 天的衔接重建。"
+      },
+      {
+        "id": "d11-b2",
+        "heading": "Trace concentrations 痕量浓度",
+        "text": "低浓度产品对背景杂质及测量误差更加敏感。10 ppm 目标中额外 1 ppm 代表相对 10% 的变化，而不是 1%。必须区分绝对 ppm 变化与相对百分比。"
+      },
+      {
+        "id": "d11-b3",
+        "heading": "Homogeneity vs stability 均匀性与稳定性",
+        "text": "Homogeneity（均匀性）关注多个代表性取样是否一致；stability（稳定性）关注组分值是否随时间改变。表面吸附/解吸、相互作用与取样条件可能导致变化；具体机制取决于组分、容器材料和条件。"
+      },
+      {
+        "id": "d11-b4",
+        "heading": "Worked example 漂移",
+        "text": "初始认证值 10.00 ppm，12 月测量 9.70 ppm。差值 −0.30 ppm，相对变化 −3.0%。能否判断真实漂移需要考虑两次测量不确定度、共同校准误差及分析系统漂移。"
+      },
+      {
+        "id": "d11-b5",
+        "heading": "Study design 稳定性实验",
+        "text": "测试多个独立气瓶、多个时间点，在规定条件下重复测量，并记录参考气体与校准条件。区分瓶间变异、同一瓶随时间变化及仪器漂移。有效期需要充分证据及预先规定的判定标准。"
+      },
+      {
+        "id": "d11-b6",
+        "heading": "Engineering connection & English",
+        "text": "类似医疗传感器设计中的长期漂移与批间差异。What evidence supports the proposed shelf life? — 哪些证据支持拟定有效期？ Can we distinguish analytical drift from mixture instability?"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "10 ppm 中多出 1 ppm，相对变化？",
+        "options": [
+          "1%",
+          "10%",
+          "100%"
+        ],
+        "answer": 1,
+        "explanation": "1/10 ×100% = 10%。"
+      },
+      {
+        "question": "10.00 ppm 降到 9.70 ppm，相对变化？",
+        "options": [
+          "−3%",
+          "−0.3%",
+          "+3%"
+        ],
+        "answer": 0,
+        "explanation": "−0.30/10.00 × 100% = −3%。"
+      },
+      {
+        "question": "多次读取同一气瓶可以替代多个独立气瓶吗？",
+        "options": [
+          "是",
+          "只要分析仪相同",
+          "不能"
+        ],
+        "answer": 2,
+        "explanation": "重复性不能代替瓶间变异证据。"
+      }
+    ],
+    "minutes": 20,
+    "pdf": "pdfs/Linde_Day_11.pdf",
+    "refs": [
+      [
+        "NIST traceable calibration gases",
+        "https://www.nist.gov/programs-projects/traceable-calibration-gases-srms-ntrms-and-protocol-gases"
+      ],
+      [
+        "NIST gas mixture SRMs",
+        "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.260-222.pdf"
+      ],
+      [
+        "Linde Specialty Gas Mixtures",
+        "https://www.lindedirect.com/solutions/specialty-gases-solutions/specialty-gas-mixtures"
+      ]
+    ],
+    "reconstructed": true,
+    "calc": "drift"
+  },
+  {
+    "day": 12,
+    "date": "2026-12-20",
+    "title": "Gas Purity Grades & Specifications",
+    "zh": "气体纯度等级与产品规格",
+    "short": "Purity & specifications",
+    "category": "Specialty gases",
+    "summary": "Interpret grade codes, impurity limits, certificates and conformity decisions.",
+    "blocks": [
+      {
+        "id": "d12-b1",
+        "heading": "Learning objectives 学习目标",
+        "text": "解读纯度代码、杂质上限、用途等级、分析证书和合格判定。"
+      },
+      {
+        "id": "d12-b2",
+        "heading": "Purity grades 纯度代码",
+        "text": "Minimum purity（最低纯度）是主组分保证下限。总杂质上限 ppm = (100 − 纯度百分数) × 10,000（完整同基准计量）。常见惯例：4.5 = 99.995% / 50 ppm；5.0 = 99.999% / 10 ppm；5.5 = 99.9995% / 5 ppm；6.0 = 99.9999% / 1 ppm。名称随产品而异。"
+      },
+      {
+        "id": "d12-b3",
+        "heading": "Grade is not universal quality 等级不是通用质量排名",
+        "text": "Industrial、research/UHP、electronic、medical grade 针对不同用途；医疗级还涉及适用药品质量与监管。Calibration gas 强调赋值、稳定性与溯源。不能仅凭纯度判定适用。"
+      },
+      {
+        "id": "d12-b4",
+        "heading": "Public product comparison 公开历史目录比较",
+        "text": "讲义引用历史 Praxair/Linde 氮气目录：UHP 5.0 与 Ultra Zero Ambient 5.0 均为 99.999%。前者 O₂ <1 ppm、水分 <3 ppm；后者 O₂ <2 ppm、水分 <2 ppm，CO₂ <0.5、CO <0.1、NOx <0.02 ppm；两者 THC <0.5 ppm。未列不等于零。采购前须核实现行规格。"
+      },
+      {
+        "id": "d12-b5",
+        "heading": "Point of use 使用点",
+        "text": "气瓶合格不保证使用点合格。管路残留、泄漏、吸附或解吸可改变组成。假设 5.0 氮气杂质 O₂ 1.2、水 2.0、CO₂ 0.8、其他 3.0 ppm，合计 7.0 ppm 即纯度 99.9993%；若 O₂ 上限 1.0 ppm，中心值不符合单项规格。"
+      },
+      {
+        "id": "d12-b6",
+        "heading": "Specifications and certificates 文件与证书",
+        "text": "Specification sheet：保证限值、基准、条件；COA（Certificate of Analysis）：批次或气瓶分析结果；SDS（Safety Data Sheet）：危险与安全信息，不能替代 COA。LOD 检出限不同于 LOQ 定量限；ND 未检出不等于零。"
+      },
+      {
+        "id": "d12-b7",
+        "heading": "Conformity assessment 合格判定",
+        "text": "假设上限 2.0 ppm，结果 1.8 ppm，扩展不确定度 0.4 ppm；采用保守规则 y + U ≤ L 时，上界 2.2 ppm，不能判定合格。这是教学规则，实际依据质量体系与客户约定。"
+      },
+      {
+        "id": "d12-b8",
+        "heading": "Engineering connection & English",
+        "text": "校准气的赋值、干湿基准和干扰物规格比单纯氮气纯度更重要。Which impurity limits are critical for this application? Is this a guaranteed specification or a typical value? What decision rule is used for conformity assessment?"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "5.7 气体最低纯度及总杂质上限？",
+        "options": [
+          "99.9997%，3 ppm",
+          "99.995%，50 ppm",
+          "99.999%，10 ppm"
+        ],
+        "answer": 0,
+        "explanation": "同一计量基准下 100−99.9997 = 0.0003%，即 3 ppm。"
+      },
+      {
+        "question": "两瓶氮气保证水分 <3 及 <2 ppm；需求 <2 ppm，哪个有足够目录保证？",
+        "options": [
+          "第一瓶",
+          "第二瓶",
+          "都没有"
+        ],
+        "answer": 1,
+        "explanation": "第一瓶实际可能满足，但目录保证不足。"
+      },
+      {
+        "question": "CO=0.8 ppm，U=0.3 ppm，上限 1 ppm，采用 y+U≤L？",
+        "options": [
+          "可接受",
+          "证明真实超限",
+          "不能按该规则接受"
+        ],
+        "answer": 2,
+        "explanation": "上界 1.1 ppm；不能视为已证明真实超限。"
+      }
+    ],
+    "minutes": 20,
+    "pdf": "pdfs/Linde_Day_12_Purity_Grades.pdf",
+    "refs": [
+      [
+        "NIST traceable calibration gases",
+        "https://www.nist.gov/programs-projects/traceable-calibration-gases-srms-ntrms-and-protocol-gases"
+      ],
+      [
+        "NIST gas mixture SRMs",
+        "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.260-222.pdf"
+      ],
+      [
+        "Linde Specialty Gas Mixtures",
+        "https://www.lindedirect.com/solutions/specialty-gases-solutions/specialty-gas-mixtures"
+      ],
+      [
+        "Original lesson PDF: public catalogue and FDA references",
+        "pdfs/Linde_Day_12_Purity_Grades.pdf"
+      ]
+    ],
+    "reconstructed": false,
+    "calc": "purity"
+  },
+  {
+    "day": 13,
+    "date": "2026-12-21",
+    "title": "Metrology & Measurement Uncertainty",
+    "zh": "计量学与测量不确定度",
+    "short": "Metrology",
+    "category": "Specialty gases",
+    "summary": "Build an uncertainty budget and connect calibration, traceability and acceptance.",
+    "blocks": [
+      {
+        "id": "d13-b1",
+        "heading": "Learning objectives 学习目标",
+        "text": "区分准确度、精密度、偏倚及重复性；理解 A 类和 B 类不确定度、合成和扩展不确定度、校准与计量溯源。"
+      },
+      {
+        "id": "d13-b2",
+        "heading": "Measurement quality 测量质量",
+        "text": "Measurand（被测量）是规定条件下要测的量。Accuracy（准确度）为测量值与真值接近程度，不是独立数值。Precision（精密度）描述重复测量一致性；bias（偏倚）为系统误差估计。Repeatability（重复性）与 reproducibility（再现性）由不同测量条件区分。增加重复次数不消除系统偏倚。"
+      },
+      {
+        "id": "d13-b3",
+        "heading": "Calibration curve 校准曲线",
+        "text": "S = a + bC。用有证标准气拟合截距 a、灵敏度 b；未知样 S=0.50 V，a=0.10 V，b=0.50 V/ppm，则 C=(0.50−0.10)/0.50=0.80 ppm。需检查残差、适用范围、基体效应及独立质控样品。"
+      },
+      {
+        "id": "d13-b4",
+        "heading": "Uncertainty budget 不确定度预算",
+        "text": "A 类用统计分析评定；B 类用证书、仪器规格等其他信息评定，不等同于随机误差与系统误差。重复读数 0.76、0.82、0.79、0.85、0.78 ppm：均值 0.800，s=0.0354，uA=s/√5=0.0158 ppm。其他独立分量：参考气 0.040、校准模型 0.030、取样 0.020 ppm。"
+      },
+      {
+        "id": "d13-b5",
+        "heading": "Combined and expanded uncertainty 合成与扩展",
+        "text": "若分量已转换至输出单位且相互独立，uc=√(0.0158²+0.040²+0.030²+0.020²)=0.0561 ppm；k=2，U=0.112 ppm。报告 0.80 ±0.11 ppm（k=2）。相关分量需考虑协方差，避免重复计入。覆盖概率约 95% 需要适当假设。"
+      },
+      {
+        "id": "d13-b6",
+        "heading": "Conformity and traceability 合格判定与溯源",
+        "text": "上限 1.00 ppm，保守规则 y+U≤L：0.80+0.112=0.912，可接受；0.95+0.112=1.062，不能接受。计量溯源是通过有文件记录且不中断的校准链联系规定参考，每环节贡献不确定度。NIST SRM/NTRM 支持气体溯源。"
+      },
+      {
+        "id": "d13-b7",
+        "heading": "Engineering connection & English",
+        "text": "参考气不够准确，难以辨别 CO₂ 传感器偏差来自传感器还是输入。What is the dominant contributor to the uncertainty budget? What is the coverage factor? Is the result traceable to a certified reference material?"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "五次读数高度一致但比参考值高 0.2 ppm，说明什么？",
+        "options": [
+          "重复性差",
+          "重复性好、有正偏倚迹象",
+          "证明没有误差"
+        ],
+        "answer": 1,
+        "explanation": "需考虑参考值不确定度并检查校准。"
+      },
+      {
+        "question": "独立标准不确定度 0.03、0.04 ppm，k=2 的 U？",
+        "options": [
+          "0.10 ppm",
+          "0.07 ppm",
+          "0.14 ppm"
+        ],
+        "answer": 0,
+        "explanation": "uc=0.05 ppm，U=0.10 ppm。"
+      },
+      {
+        "question": "5.10% ±0.10 pp 的相对不确定度？",
+        "options": [
+          "0.10%",
+          "5.10%",
+          "约 1.96%"
+        ],
+        "answer": 2,
+        "explanation": "0.10/5.10×100%；与制造容差不同。"
+      }
+    ],
+    "minutes": 20,
+    "pdf": "pdfs/Linde_Day_13_Metrology.pdf",
+    "refs": [
+      [
+        "NIST traceable calibration gases",
+        "https://www.nist.gov/programs-projects/traceable-calibration-gases-srms-ntrms-and-protocol-gases"
+      ],
+      [
+        "NIST gas mixture SRMs",
+        "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.260-222.pdf"
+      ],
+      [
+        "Linde Specialty Gas Mixtures",
+        "https://www.lindedirect.com/solutions/specialty-gases-solutions/specialty-gas-mixtures"
+      ],
+      [
+        "NIST Metrological Traceability",
+        "https://www.nist.gov/metrology/metrological-traceability"
+      ],
+      [
+        "NIST TN 1297",
+        "https://www.nist.gov/pml/nist-technical-note-1297"
+      ]
+    ],
+    "reconstructed": false,
+    "calc": "uncertainty"
+  },
+  {
+    "day": 14,
+    "date": "2026-12-22",
+    "title": "Week 2 Review: Specialty Gas R&D Case Study",
+    "zh": "第二周综合复习：特种气体研发案例",
+    "short": "Week 2 review",
+    "category": "Review",
+    "summary": "Connect product requirements, blend design, uncertainty, stability and release decisions.",
+    "blocks": [
+      {
+        "id": "d14-b1",
+        "heading": "Case study & objectives 案例与目标",
+        "text": "一家虚构医疗器械公司需要验证呼吸 CO₂ 传感器的 CO₂/N₂ 实验室校准混合气。目标 5.00 mol%，制造容差 ±2% relative，扩展不确定度 ≤0.05 pp，12 月浓度变化 ≤0.05 pp，背景水分 ≤3 ppm。均为教学假设，不代表 Linde 规格或实习项目。"
+      },
+      {
+        "id": "d14-b2",
+        "heading": "From requirements to evidence 需求与证据",
+        "text": "目标浓度 → 认证值与配气记录；水分 → 适用痕量分析；不确定度 → 校准链与预算；稳定性 → 多瓶多时间点证据。5.0 级 N₂ 理论总杂质上限 10 ppm，不能据此保证水分 ≤3 ppm。最终产品也须验证。"
+      },
+      {
+        "id": "d14-b3",
+        "heading": "Gravimetric blending 重量法计算",
+        "text": "以理想纯组分和 100 mol 为基准：CO₂ 5 mol ×44.01 = 220.05 g；N₂ 95 mol ×28.014 = 2661.33 g；CO₂ 质量分数 220.05/2881.38=7.64%，不等于摩尔分数。实际配气需考虑原料纯度、称量不确定度与独立分析；不是充装规程。"
+      },
+      {
+        "id": "d14-b4",
+        "heading": "Product tolerance & uncertainty 容差和不确定度",
+        "text": "5.00 ×2% = 0.10 pp，允许区间 4.90–5.10 mol%。假设标准不确定度分量(pp)：参考气 0.015、重复性 0.010、校准模型 0.012、取样 0.008；独立假设 uc=0.0231 pp，k=2 时 U=0.0462 pp，满足 ≤0.05 pp。"
+      },
+      {
+        "id": "d14-b5",
+        "heading": "Acceptance 验收",
+        "text": "假设双侧保护带规则：认证值 ±U 完全位于容差区间。5.04 ±0.0462 给出 4.9938–5.0862 mol%，通过该规则；若认证值 5.08，上界 5.1262，不能接受。制造容差与不确定度不可互相替代。"
+      },
+      {
+        "id": "d14-b6",
+        "heading": "Stability & experimental design 稳定性与实验设计",
+        "text": "虚构三个独立气瓶 A/B/C 在 0、3、6、12 月的值分别为 A 5.04,5.03,5.02,5.00；B 5.02,5.02,5.01,4.99；C 5.03,5.02,5.01,4.97 mol%。12 月漂移 −0.04、−0.03、−0.06 pp。C 超过中心值漂移限值，平均 −0.043 pp 掩盖单瓶失效。应评价差值不确定度、共通校准误差与瓶间变异；重复读数不能代替独立气瓶。"
+      },
+      {
+        "id": "d14-b7",
+        "heading": "Engineering connection & English",
+        "text": "干燥 CO₂/N₂ 可验证传感器基线与响应，但不能代替湿度、氧气基体、温度和动态响应等实际使用条件。Verification 和 validation 分别回答满足规格与适合预期用途。What are the critical quality attributes? Does the uncertainty budget support the acceptance criterion? What evidence supports the proposed shelf life?"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "5.00 mol% ±2% relative 的允许浓度范围？",
+        "options": [
+          "3–7 mol%",
+          "4.90–5.10 mol%",
+          "4.98–5.02 mol%"
+        ],
+        "answer": 1,
+        "explanation": "5.00×0.02=0.10 pp。"
+      },
+      {
+        "question": "0.03 和 0.04 pp 独立标准不确定度，k=2 的 U？",
+        "options": [
+          "0.05 pp",
+          "0.07 pp",
+          "0.10 pp"
+        ],
+        "answer": 2,
+        "explanation": "uc=0.05 pp，U=0.10 pp，超案例要求。"
+      },
+      {
+        "question": "单瓶漂移超限但平均满足，可以宣布全部合格吗？",
+        "options": [
+          "不能",
+          "可以",
+          "仅看平均即可"
+        ],
+        "answer": 0,
+        "explanation": "均值掩盖单瓶失效，需评价差值不确定度和瓶间变异。"
+      }
+    ],
+    "minutes": 20,
+    "pdf": "pdfs/Linde_Day_14_Weekly_Review.pdf",
+    "refs": [
+      [
+        "NIST traceable calibration gases",
+        "https://www.nist.gov/programs-projects/traceable-calibration-gases-srms-ntrms-and-protocol-gases"
+      ],
+      [
+        "NIST gas mixture SRMs",
+        "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.260-222.pdf"
+      ],
+      [
+        "Linde Specialty Gas Mixtures",
+        "https://www.lindedirect.com/solutions/specialty-gases-solutions/specialty-gas-mixtures"
+      ],
+      [
+        "NIST TN 1297",
+        "https://www.nist.gov/pml/nist-technical-note-1297"
+      ]
+    ],
+    "reconstructed": false,
+    "calc": "acceptance"
+  }
+]
